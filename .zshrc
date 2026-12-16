@@ -84,10 +84,6 @@ _load_pmodule spectrum    # 256 colors support
 _load_pmodule utility     # Adds -i flags to cp/mv/rm (confirmation prompts)
 _load_pmodule completion  # Completion styles and menu-select widget
 
-# Tmux
-zstyle ':prezto:module:tmux:session' name '0'
-_load_pmodule tmux
-
 unfunction _load_pmodule
 # }}}
 
@@ -97,8 +93,6 @@ zinit ice pick"lib/async.zsh" src"dracula.zsh-theme"; zinit light dracula/zsh
 
 # FZF color settings (keep for potential FZF usage)
 export FZF_DEFAULT_OPTS='--color=fg:#f8f8f2,bg:#282a36,hl:#bd93f9 --color=fg+:#f8f8f2,bg+:#44475a,hl+:#bd93f9 --color=info:#ffb86c,prompt:#50fa7b,pointer:#ff79c6 --color=marker:#ff79c6,spinner:#ffb86c,header:#6272a4'
-# Enable fzf-tmux integration (opens in tmux split pane when inside tmux)
-export FZF_TMUX=1
 # }}}
 
 # misc plugins {{{
@@ -108,10 +102,6 @@ zinit ice wait'1' lucid; zinit light djui/alias-tips
 
 # prompt {{{
 eval "$(starship init zsh)"
-# }}}
-
-# tmux {{{
-zinit ice lucid wait'!0a' as'null' id-as'tpm' atclone'mkdir -p $HOME/.tmux/plugins; ln -sf $ZINIT[PLUGINS_DIR]/tpm $HOME/.tmux/plugins/tpm' ; zinit light tmux-plugins/tpm
 # }}}
 
 # completion {{{

@@ -14,7 +14,6 @@
 !/.hushlogin
 !/.ripgreprc
 !/.ssh/
-!/.tmux.conf
 !/.zprofile
 !/.zshrc
 !/Brewfile
@@ -28,7 +27,6 @@
 !/.claude/scripts/
 !/.claude/settings.json
 /.claude/scripts/*
-!/.claude/scripts/tmux-rename.sh
 
 # .config
 /.config/*

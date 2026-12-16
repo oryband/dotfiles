@@ -8,7 +8,7 @@ The links below lead to my configuration files in this repo.
 
 I run macOS. 🍎 Packages are managed with [Homebrew][brew] — see [Brewfile](Brewfile)
 for the explicit install list (`brew bundle --file=~/Brewfile` to restore on a
-fresh machine). [Ghostty][ghostty] is my terminal with [tmux][tmux] on top for
+fresh machine). [Ghostty][ghostty] is my terminal with [herdr][herdr] on top for
 window management, and [Starship][starship] as the prompt. I code in
 [Neovim][nvim] with [AstroNvim][astro] as the distro.
 
@@ -64,12 +64,10 @@ override it.
 - **[mcp-library.json](.claude/mcp-library.json)** — catalog of MCPs that are
   opt-in per repo (not loaded globally).
 - **[settings.json](.claude/settings.json)** — hooks, model choice, status line.
-- **[scripts/tmux-rename.sh](.claude/scripts/tmux-rename.sh)** — rename the
-  current tmux window when Claude Code starts in it.
 
 [brew]: https://brew.sh
 [ghostty]: .config/ghostty/config
-[tmux]: .tmux.conf
+[herdr]: https://herdr.dev
 [starship]: .config/starship.toml
 [nvim]: .config/nvim/lua/lazy_setup.lua
 [astro]: https://astronvim.com
